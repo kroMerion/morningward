@@ -1,0 +1,25 @@
+{
+    "name": "Adam Barnett",
+    "age": 102,
+    "address": {
+        "street": "Vargas Mews",
+        "city": "Monicaborough",
+        "state": "Florida",
+        "zip": "88402"
+    },
+    "contact": {
+        "phone": "001-702-915-3244x5638",
+        "servicePhone": "800277676"
+    },
+    "birthday": "1923-07-08",
+    "ip": "160.59.8.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge authority subject common cultural window. Develop chance above while interview environmental boy action.",
+        "bio": "Office situation class ahead. Charge require Mr which national say door why. Person suffer hear else determine painting.\nInvestment future west instead. Account skin close."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
