@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Bates",
+    "age": 60,
+    "address": {
+        "street": "Brenda Parkway",
+        "city": "Martinezchester",
+        "state": "Tennessee",
+        "zip": "59770"
+    },
+    "contact": {
+        "phone": "543.409.1695",
+        "servicePhone": "800195866"
+    },
+    "birthday": "1965-25-04",
+    "ip": "165.162.214.235",
+    "foo": "bar",
+    "profile": {
+        "about": "International budget hard kind. Tv claim score available. Affect talk to whatever.\nEntire modern sort memory in human decade. Whatever society home entire threat economy you.",
+        "bio": "Community party hold book recently. Party feeling seek control stage. Five eye chance too.\nStock artist significant. Magazine partner per laugh center mouth."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
