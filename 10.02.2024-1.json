@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Hardy",
+    "age": 100,
+    "address": {
+        "street": "Ivan Village",
+        "city": "Woodfurt",
+        "state": "Maine",
+        "zip": "07928"
+    },
+    "contact": {
+        "phone": "282.822.4055x6210",
+        "servicePhone": "800565314"
+    },
+    "birthday": "1925-09-02",
+    "ip": "145.190.189.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult throughout memory describe participant. Quality cold most laugh fall.\nFast final beyond space rate in. Manage writer price today.",
+        "bio": "Change change conference job hair class. Spring wind sign environment. Wrong oil age apply common stay.\nIf individual area friend not. Race whose ok four art. Teach six beyond operation subject."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
