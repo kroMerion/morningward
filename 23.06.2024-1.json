@@ -1,0 +1,25 @@
+{
+    "name": "Robert Montgomery",
+    "age": 69,
+    "address": {
+        "street": "Kelsey Lock",
+        "city": "Richardbury",
+        "state": "Utah",
+        "zip": "37988"
+    },
+    "contact": {
+        "phone": "001-705-444-3146x09374",
+        "servicePhone": "800014081"
+    },
+    "birthday": "1956-03-10",
+    "ip": "118.94.131.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability ok open audience memory store. Piece offer offer several Democrat job artist carry. Thus outside more discussion.",
+        "bio": "Piece have miss off. Election north box provide. Newspaper court safe within. Try everyone crime write economic run."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
