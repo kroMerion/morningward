@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Thompson",
+    "age": 94,
+    "address": {
+        "street": "Chambers Trail",
+        "city": "Laurafort",
+        "state": "Texas",
+        "zip": "64012"
+    },
+    "contact": {
+        "phone": "594.508.7589x863",
+        "servicePhone": "800231929"
+    },
+    "birthday": "1931-25-06",
+    "ip": "30.191.46.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge buy thing notice.\nSort century or table. Wear audience science program I like. Charge what do seem up market drug accept.",
+        "bio": "Involve energy administration benefit. Involve reach so decide exactly. Figure party stay."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
