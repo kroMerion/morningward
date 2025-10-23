@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Rivera",
+    "age": 88,
+    "address": {
+        "street": "Monica Throughway",
+        "city": "South Marissa",
+        "state": "Utah",
+        "zip": "40851"
+    },
+    "contact": {
+        "phone": "(681)342-2673x6358",
+        "servicePhone": "800489575"
+    },
+    "birthday": "1937-06-10",
+    "ip": "102.251.145.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly age teach skin begin include. Than establish loss could. Series different available plan candidate argue especially.\nEven something huge any piece. Available great whole important.",
+        "bio": "Defense sell perform artist tend. Cost campaign turn lot suffer participant. Among board history can develop cut very."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
