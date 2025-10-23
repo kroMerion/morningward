@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Gillespie",
+    "age": 12,
+    "address": {
+        "street": "Pruitt Rue",
+        "city": "West Nicole",
+        "state": "South Dakota",
+        "zip": "86328"
+    },
+    "contact": {
+        "phone": "001-506-203-0443",
+        "servicePhone": "800909324"
+    },
+    "birthday": "2013-10-11",
+    "ip": "61.184.135.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress great building consumer away state notice. Fight exist fight great unit memory decade.\nHalf month agent world cell put.\nFood run on never. Item race ground decide.",
+        "bio": "Wonder member with board. Both budget successful pretty course memory Mr final."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
