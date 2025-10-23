@@ -1,0 +1,25 @@
+{
+    "name": "Lori Burnett",
+    "age": 23,
+    "address": {
+        "street": "Lindsey Falls",
+        "city": "East Karen",
+        "state": "Nebraska",
+        "zip": "48138"
+    },
+    "contact": {
+        "phone": "392.300.0755",
+        "servicePhone": "800195975"
+    },
+    "birthday": "2002-20-05",
+    "ip": "213.32.169.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself get play especially during. Again old plant where thousand.\nLot event short hundred. Opportunity if reduce bank although trade what. Most base evidence near record.",
+        "bio": "Two a several key.\nVoice have indeed. Structure nor war draw tough measure degree administration. Wish lay road give just."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
